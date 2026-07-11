@@ -328,21 +328,6 @@ export function ConfiguratorPanel({
                     </span>
                     <span>License: CC BY-NC-ND 4.0</span>
                   </div>
-
-                  <div className="h-px bg-white/5" />
-
-                  {/* Range Rover */}
-                  <div className="text-xs text-[#c9c9c9] leading-relaxed flex flex-col gap-0.5">
-                    <span className="font-bold text-[#d4af37]">Range Rover (2022)</span>
-                    <span>Model: tonielpro520</span>
-                    <span>
-                      Source:{" "}
-                      <a href="https://skfb.ly/pF9zJ" target="_blank" rel="noopener noreferrer" className="text-[#d4af37]/80 hover:underline">
-                        https://skfb.ly/pF9zJ
-                      </a>
-                    </span>
-                    <span>License: CC BY 4.0</span>
-                  </div>
                 </div>
               </motion.div>
             </div>

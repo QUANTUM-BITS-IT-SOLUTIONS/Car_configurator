@@ -9,8 +9,8 @@ This application allows customers to select from a premium fleet of vehicles, ex
 ## 🌟 Key Features
 
 *   **Immersive 3D Viewport:** Spin, orbit, and zoom using responsive mouse drag or multi-touch gestures. Fully powered by Three.js and React Three Fiber.
-*   **Premium Fleet (16 Vehicles):** Dynamic loading support for a wide range of highly-detailed vehicle models including:
-    *   *SUVs & Off-roaders:* Scorpio-N, Mercedes-Benz G63 AMG, Ford Endeavour, Toyota Fortuner, Tata Safari, Range Rover
+*   **Premium Fleet (15 Vehicles):** Dynamic loading support for a wide range of highly-detailed vehicle models including:
+    *   *SUVs & Off-roaders:* Scorpio-N, Mercedes-Benz G63 AMG, Ford Endeavour, Toyota Fortuner, Tata Safari
     *   *Sports & Performance:* BMW M4 Coupe, Mercedes-Benz SL63 Roadster, Lamborghini Huracan, Porsche GT3 RS, Ferrari LaFerrari
     *   *Sedans & Utility:* Toyota Hilux, Volkswagen Virtus, Skoda Superb, Suzuki Ciaz, Maruti 800
 *   **Diverse Paint & Wrap Categories:**

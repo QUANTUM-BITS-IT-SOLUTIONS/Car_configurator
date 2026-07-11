@@ -114,13 +114,6 @@ export const VEHICLES: Vehicle[] = [
     modelUrl: "/models/laferrari.glb",
     bodyKeywords: ["body"]
   },
-  {
-    id: "rangerover",
-    name: "Range Rover",
-    tagline: "Ultra-Luxury SUV",
-    modelUrl: "/models/2022_land_rover_range_rover.glb",
-    bodyKeywords: ["carro_pintura", "carro_plastico", "carro_plastico_1", "=carro_metal_preto"]
-  },
 ]
 
 /**
