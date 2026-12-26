@@ -6,12 +6,12 @@ export function Logo() {
       initial={{ opacity: 0, y: -10 }}
       animate={{ opacity: 1, y: 0 }}
       transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1] }}
-      className="flex items-center select-none"
+      className="relative h-10 w-10 md:h-12 md:w-12 overflow-hidden select-none"
     >
       <img
         src="/logo.png"
-        alt="HydroWash Carwash & Detailing Studio"
-        className="h-8 md:h-10 w-auto object-contain brightness-105"
+        alt="QbitsLabs"
+        className="absolute left-[-13.48%] top-[-88.04%] w-[117.17%] h-[272.61%] max-w-none invert brightness-105"
       />
     </motion.div>
   )

@@ -262,11 +262,11 @@ export default function App() {
             rel="noopener noreferrer"
             className="text-[#d4af37] hover:underline hover:text-[#e6c860] font-semibold transition-colors"
           >
-            Qbits
+            QbitsLabs
           </a>
         </div>
         <div className="text-center sm:text-right">
-          © 2026 HydroWash Car Wash & Detailing Studio. All rights reserved.
+          © 2026 Quantum Bits IT Solutions Labs. All rights reserved.
         </div>
       </footer>
     </main>

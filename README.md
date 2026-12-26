@@ -163,5 +163,5 @@ npm run preview
 
 ## 🤝 Credits & Copyright
 
-*   **Development:** Powered by [Qbits](https://qbitslabs.com)
+*   **Development:** Powered by [QbitsLabs](https://qbitslabs.com)
 *   **Client:** © 2026 **HydroWash Car Wash & Detailing Studio**. All rights reserved.
